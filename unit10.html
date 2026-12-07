@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 10 – Electrolytes, Acids and Bases</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "u10",
+  title: "Unit 10 · Electrolytes, Acids and Bases",
+  intro: `<p>Elements and compounds, strong and weak electrolytes, strong and weak acids and bases, Arrhenius and Brønsted–Lowry definitions, pH and pOH, indicators, and conductivity.</p>`,
+  prev: ["unit9.html", "Previous Chapter"],
+  next: ["final.html", "Next: Final Practice"],
+  topics: [
+    {
+      title: "Types of substances and electrolytes",
+      html: `
+<ul>
+<li><b>Elements</b>: pure substances that <b>can't be broken down</b> into simpler substances (Ag, Cu, Au).</li>
+<li><b>Compounds</b>: formed when elements combine (NaCl, H<sub>2</sub>O).</li>
+<li><b>Electrolytes</b>: substances that form <b>ions</b> when dissolved in water and can <b>conduct electricity</b>.</li>
+</ul>
+<table>
+<tr><th>Strong electrolytes</th><th>Weak electrolytes</th></tr>
+<tr><td><b>Completely</b> dissociate into ions. Strong acids, bases and salts.<br>Examples: <b>HCl, NaOH, NaCl</b></td><td><b>Partially</b> dissociate. Weak acids, weak bases and others.<br>Examples: <b>CH<sub>3</sub>COOH, NH<sub>3</sub>, CH<sub>3</sub>COONH<sub>4</sub></b></td></tr>
+</table>`,
+      quiz: [
+        ["Pure substances that cannot be broken down into simpler substances are:", "Elements", "Compounds", "Mixtures", "Solutions"],
+        ["Electrolytes are substances that:", "Form ions in water and conduct electricity", "Never dissolve", "Are always gases", "Have no charge in water"],
+        ["Strong electrolytes:", "Completely dissociate into ions", "Partially dissociate", "Do not dissociate", "Are always weak acids"],
+        ["Which is a weak electrolyte?", "CH₃COOH (acetic acid)", "HCl", "NaOH", "NaCl"],
+        ["NaCl in water is a:", "Strong electrolyte", "Weak electrolyte", "Nonelectrolyte", "Element"]
+      ]
+    },
+    {
+      title: "Strong and weak acids, bases and salts",
+      html: `
+<p>An acid or base's <b>strength</b> = its <b>degree of ionization</b>. Strong = ionizes <b>completely</b>; weak = ionizes only <b>slightly</b>.</p>
+<table>
+<tr><th>Strong acids</th><th>Weak acids</th></tr>
+<tr><td>HCl, HI, HBr, HNO<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub>, HClO<sub>3</sub>, HClO<sub>4</sub></td><td>H<sub>2</sub>CO<sub>3</sub> (carbonic), <b>HF</b>, HCN, acetic HC<sub>2</sub>H<sub>3</sub>O<sub>2</sub>, HNO<sub>2</sub>, H<sub>2</sub>SO<sub>3</sub>, HClO<sub>2</sub></td></tr>
+</table>
+<table>
+<tr><th>Strong bases</th><th>Weak bases</th></tr>
+<tr><td>LiOH, NaOH, KOH, Ca(OH)<sub>2</sub>, Ba(OH)<sub>2</sub></td><td>NH<sub>3</sub> (ammonia), NH<sub>4</sub>OH, pyridine C<sub>5</sub>H<sub>5</sub>N, methylamine CH<sub>3</sub>NH<sub>2</sub></td></tr>
+</table>
+<p><b>Salts:</b> NaCl, MgSO<sub>4</sub>, NH<sub>4</sub>NO<sub>3</sub>, CaCl<sub>2</sub>.</p>
+<div class="box"><b>Traps</b>HF is a <b>weak</b> acid even though HCl, HBr and HI are strong. Ammonia (NH₃) is a <b>weak</b> base.</div>`,
+      quiz: [
+        ["Which is a strong acid?", "HNO₃", "HF", "HCN", "H₂CO₃"],
+        ["Which is a weak acid?", "HF", "HCl", "HBr", "HClO₄"],
+        ["Which is a strong base?", "KOH", "NH₃", "Pyridine", "Methylamine"],
+        ["Ammonia, NH₃, is a:", "Weak base", "Strong base", "Strong acid", "Salt"],
+        ["MgSO₄ is an example of a(n):", "Salt", "Acid", "Base", "Element"]
+      ]
+    },
+    {
+      title: "Acid–base balance and definitions",
+      html: `
+<ul>
+<li><b>Acid–base balance</b> is vital for the body's <b>homeostasis</b>; acid production is balanced by base production.</li>
+</ul>
+<table>
+<tr><th></th><th>Acid</th><th>Base</th></tr>
+<tr><td><b>Arrhenius</b></td><td>Produces <b>H<sup>+</sup></b> ions in water</td><td>Produces <b>OH<sup>−</sup></b> ions in water</td></tr>
+<tr><td><b>Brønsted–Lowry</b></td><td>Proton (H<sup>+</sup>) <b>donor</b></td><td>Proton (H<sup>+</sup>) <b>acceptor</b></td></tr>
+</table>
+<p>Examples: HCl → H<sup>+</sup> + Cl<sup>−</sup> (acid) · NaOH → Na<sup>+</sup> + OH<sup>−</sup> (base).</p>`,
+      quiz: [
+        ["According to Arrhenius, an acid:", "Produces H⁺ ions in aqueous solution", "Produces OH⁻ ions", "Accepts protons", "Accepts electrons"],
+        ["According to Arrhenius, a base:", "Produces OH⁻ ions in aqueous solution", "Produces H⁺ ions", "Donates protons", "Is always a salt"],
+        ["According to Brønsted–Lowry, an acid is a:", "Proton donor", "Proton acceptor", "Electron donor", "Neutron donor"],
+        ["According to Brønsted–Lowry, a base is a:", "Proton acceptor", "Proton donor", "Electron acceptor", "Salt"],
+        ["Acid–base balance is important for the body's:", "Homeostasis", "Height", "Hair colour", "Bone count"]
+      ]
+    },
+    {
+      title: "pH, pOH and Kw",
+      html: `
+<ul>
+<li>Water ionizes slightly: H<sub>2</sub>O ⇌ H<sup>+</sup> + OH<sup>−</sup></li>
+<li><b>K<sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 1.0 × 10<sup>−14</sup></b> at 25 °C.</li>
+<li><b>Neutral</b>: [H<sup>+</sup>] = [OH<sup>−</sup>] = 1.0 × 10<sup>−7</sup> M. <b>Acidic</b>: [H<sup>+</sup>] &gt; [OH<sup>−</sup>]. <b>Basic</b>: [H<sup>+</sup>] &lt; [OH<sup>−</sup>].</li>
+</ul>
+<div class="formula">pH = −log[H⁺]</div>   <div class="formula">pOH = −log[OH⁻]</div>   <div class="formula">pH + pOH = 14</div>
+<table>
+<tr><th>pH</th><th>Meaning</th><th>pOH</th></tr>
+<tr><td>&lt; 7</td><td>Acidic</td><td>&gt; 7</td></tr>
+<tr><td>7</td><td>Neutral</td><td>7</td></tr>
+<tr><td>&gt; 7</td><td>Basic</td><td>&lt; 7</td></tr>
+</table>
+<div class="box"><b>Quick log trick</b>If [H⁺] = 1 × 10⁻ⁿ, then pH = n. So [H⁺] = 1 × 10⁻³ gives pH 3; [OH⁻] = 1 × 10⁻² gives pOH 2, so pH = 12.</div>`,
+      quiz: [
+        ["The pH of a neutral solution at 25 °C is:", "7", "0", "14", "1"],
+        ["A solution with [H⁺] = 1 × 10⁻³ M has pH:", "3", "11", "−3", "7"],
+        ["If pOH = 4, the pH is:", "10", "4", "14", "18"],
+        ["A pH greater than 7 indicates a(n):", "Basic solution", "Acidic solution", "Neutral solution", "Salt only"],
+        ["Kw at 25 °C equals:", "1.0 × 10⁻¹⁴", "1.0 × 10⁻⁷", "6.022 × 10²³", "14"]
+      ]
+    },
+    {
+      title: "Indicators and conductivity",
+      html: `
+<ul>
+<li><b>Acid–base (pH) indicators</b>: substances that <b>change colour with pH</b>. They are usually <b>weak acids or bases</b> that dissociate slightly.</li>
+<li>For an indicator HIn: HIn (acid form, e.g. <b>colourless</b>) ⇌ H<sup>+</sup> + In<sup>−</sup> (base form, e.g. <b>pink</b>). This is how <b>phenolphthalein</b> behaves.</li>
+<li><b>Conductivity</b>: the ability of a solution to carry an electric current. The current is carried by <b>ions</b>, so conductivity <b>increases</b> with ion concentration, ion mobility and temperature. It is related to <b>ionic strength</b>.</li>
+</ul>
+<div class="box"><b>Link</b>Strong electrolyte (many ions) → high conductivity. Weak electrolyte (few ions) → low conductivity. Nonelectrolyte (no ions, e.g. sugar) → no conductivity.</div>`,
+      quiz: [
+        ["Acid–base indicators are usually:", "Weak acids or bases that change colour with pH", "Strong acids", "Salts", "Metals"],
+        ["For the indicator in the slides, the acid form is colourless and the base form is:", "Pink", "Blue", "Green", "Black"],
+        ["In solution, electric current is carried by:", "Ions", "Neutral molecules", "Protons in the nucleus", "Light"],
+        ["Conductivity increases when:", "Ion concentration increases", "Ion concentration decreases", "Ions are removed", "The solution is pure water only"],
+        ["Which solution would conduct electricity best?", "0.1 M NaCl (strong electrolyte)", "0.1 M acetic acid", "0.1 M sugar", "Pure water"]
+      ]
+    }
+  ],
+  review: [
+    ["Gold (Au) is an example of a(n):", "Element", "Compound", "Mixture", "Electrolyte"],
+    ["H₂O is an example of a(n):", "Compound", "Element", "Mixture", "Ion"],
+    ["Weak electrolytes:", "Only partially dissociate into ions", "Completely dissociate", "Never dissolve", "Are always salts"],
+    ["Which is a strong electrolyte?", "NaOH", "NH₃", "CH₃COOH", "CH₃COONH₄"],
+    ["The strength of an acid refers to its:", "Degree of ionization", "Concentration only", "Colour", "Mass"],
+    ["Which list contains only strong acids?", "HCl, HBr, HI, HNO₃", "HF, HCN, HCl", "H₂CO₃, HNO₂, HCl", "Acetic, HF, H₂SO₃"],
+    ["Carbonic acid, H₂CO₃, is a:", "Weak acid", "Strong acid", "Strong base", "Salt"],
+    ["Ca(OH)₂ is a:", "Strong base", "Weak base", "Weak acid", "Salt"],
+    ["Ammonium nitrate, NH₄NO₃, is a:", "Salt", "Strong base", "Strong acid", "Element"],
+    ["KOH(s) → K⁺(aq) + OH⁻(aq) shows that KOH is a(n):", "Arrhenius base", "Arrhenius acid", "Indicator", "Nonelectrolyte"],
+    ["In an acidic solution:", "[H⁺] > [OH⁻]", "[H⁺] < [OH⁻]", "[H⁺] = [OH⁻]", "There is no H⁺"],
+    ["In pure water at 25 °C, [OH⁻] equals:", "1.0 × 10⁻⁷ M", "1.0 × 10⁻¹⁴ M", "1 M", "7 M"],
+    ["pH stands for the:", "Power of hydrogen ion", "Percent of hydroxide", "Pressure of hydrogen", "Particle of helium"],
+    ["A solution with pH 2 is:", "Strongly acidic", "Strongly basic", "Neutral", "Slightly basic"],
+    ["A basic solution has a pOH:", "Less than 7", "Greater than 7", "Equal to 7", "Equal to 14"],
+    ["If [OH⁻] = 1 × 10⁻² M, the pH is:", "12", "2", "7", "10"],
+    ["pH + pOH equals:", "14", "7", "1", "0"],
+    ["Indicators work because they:", "Change colour with pH", "Conduct electricity", "Neutralize everything", "Are strong acids"],
+    ["Conductivity measurements are related to:", "Ionic strength", "Molar mass", "Viscosity", "Surface tension"],
+    ["A sugar solution does not conduct electricity because sugar:", "Does not form ions in water", "Is a strong electrolyte", "Is an acid", "Is a metal"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

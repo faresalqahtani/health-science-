@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 8 – Intermolecular Forces and Phases of Matter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "u8",
+  title: "Unit 8 · Intermolecular Forces and Phases of Matter",
+  intro: `<p>Forces between molecules, how they decide whether something is a solid, liquid or gas, the properties of liquids, vapor pressure, and the types of solids.</p>`,
+  prev: ["unit7.html", "Previous Chapter"],
+  next: ["unit9.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Intramolecular vs intermolecular forces, and the states of matter",
+      html: `
+<ul>
+<li><b>Intramolecular</b> (covalent) bonds hold atoms together <b>inside</b> a molecule. They decide shape and chemical properties.</li>
+<li><b>Intermolecular forces (IMFs)</b> act <b>between</b> molecules. They are <b>electrostatic</b> and control <b>physical</b> properties and changes of state.</li>
+<li>IMFs are much <b>weaker</b>. Water: 464 kJ/mol to break the O–H bonds vs only <b>19 kJ/mol</b> between molecules (about <b>25×</b> weaker).</li>
+<li>When water boils, H<sub>2</sub>O(l) → H<sub>2</sub>O(g): molecules separate, but the O–H bonds are <b>not</b> broken.</li>
+</ul>
+<table>
+<tr><th>State</th><th>Density</th><th>Shape</th><th>Volume</th><th>IMFs vs thermal energy</th><th>Motion</th></tr>
+<tr><td>Gas</td><td>Low</td><td>Indefinite</td><td>Indefinite</td><td>Weak</td><td>Vibrational, rotational, translational; very fast</td></tr>
+<tr><td>Liquid</td><td>High</td><td>Indefinite</td><td><b>Definite</b></td><td>Moderate</td><td>All three; fast</td></tr>
+<tr><td>Solid</td><td>High</td><td><b>Definite</b></td><td><b>Definite</b></td><td>Strong</td><td><b>Vibrational</b> only; very slow</td></tr>
+</table>`,
+      quiz: [
+        ["Intermolecular forces act:", "Between separate molecules", "Inside a molecule between atoms", "Only inside the nucleus", "Only in metals"],
+        ["When water boils, what is overcome?", "The attractions between water molecules", "The O–H covalent bonds", "The nucleus", "Ionic bonds"],
+        ["In water, intramolecular bonds are about how many times stronger than intermolecular bonds?", "25 times", "2 times", "100 times", "Equal"],
+        ["Which state has a definite volume but an indefinite shape?", "Liquid", "Solid", "Gas", "Plasma"],
+        ["Particles in a solid mainly show which type of motion?", "Vibrational", "Translational", "Rotational and translational", "Random free flight"]
+      ]
+    },
+    {
+      title: "Types of IMFs: dipole–dipole, London dispersion, hydrogen bonds",
+      html: `
+<table>
+<tr><th>Force</th><th>Found in</th><th>Key points</th></tr>
+<tr><td><b>Dipole–dipole</b></td><td><b>Polar</b> molecules with permanent dipoles (e.g. HCl)</td><td>The δ+ end of one molecule attracts the δ− end of another. Gives higher melting/boiling points than nonpolar molecules. HCl's is weak (3.3 kJ/mol), so HCl boils at −85 °C.</td></tr>
+<tr><td><b>London dispersion</b> (van der Waals)</td><td><b>Nonpolar</b> molecules (H<sub>2</sub>, O<sub>2</sub>, N<sub>2</sub>) and noble gases (He, Ne, Ar)</td><td>A <b>temporary</b> dipole forms and <b>induces</b> a dipole in a neighbour, and they attract. The weakest IMF.</td></tr>
+<tr><td><b>Hydrogen bond</b></td><td>H bonded to <b>O, N or F</b></td><td>Unusually strong and directional, but still weaker than covalent bonds.</td></tr>
+</table>
+<div class="box"><b>Polar or not?</b>HCl is polar: Cl pulls the shared electrons more (polar covalent bond). O₂ is nonpolar: both atoms pull equally, so it only has London forces.</div>
+<div class="box"><b>Strength order</b>London dispersion &lt; dipole–dipole &lt; hydrogen bond &lt; covalent bond.</div>`,
+      quiz: [
+        ["Which force acts between nonpolar molecules like O₂ and N₂?", "London dispersion forces", "Hydrogen bonds", "Dipole–dipole forces", "Ionic bonds"],
+        ["Hydrogen bonding occurs when H is bonded to:", "O, N or F", "C or H", "Na or K", "Any metal"],
+        ["Dipole–dipole forces occur between:", "Polar molecules with permanent dipoles", "Noble gas atoms only", "Metals", "Nonpolar molecules only"],
+        ["Why is HCl polar?", "Chlorine attracts the shared electrons more strongly than hydrogen", "It is ionic", "It has no electrons", "Both atoms attract electrons equally"],
+        ["A temporary dipole that induces a dipole in a neighbouring molecule describes:", "London dispersion forces", "Hydrogen bonding", "Covalent bonding", "Metallic bonding"]
+      ]
+    },
+    {
+      title: "Properties that depend on IMFs; properties of liquids",
+      html: `
+<p><b>Properties that depend on IMFs:</b> boiling and melting point · enthalpies of phase change · vapor pressure · solubility and miscibility · viscosity.</p>
+<ul>
+<li><b>Stronger IMFs</b> → higher boiling point, lower vapor pressure, higher viscosity.</li>
+<li><b>Enthalpy of phase change</b>: heat absorbed (melting, evaporating) or released (condensing) at constant pressure.</li>
+</ul>
+<h3>Liquids</h3>
+<ul>
+<li>Attractions are strong enough for a <b>definite volume</b>, but not for a definite shape; molecules <b>slide past</b> each other.</li>
+<li>Denser and much less compressible than gases.</li>
+<li><b>Physical properties of liquids:</b> relatively high density · relative incompressibility · viscosity · diffusion · fluidity · surface tension · capillary action · thermal expansion · evaporation · vaporization and condensation · boiling · formation of solids.</li>
+</ul>`,
+      quiz: [
+        ["For comparable substances, stronger IMFs generally lead to:", "A higher boiling point", "A lower boiling point", "A higher vapor pressure", "Lower viscosity"],
+        ["Which is NOT a property that depends on IMFs?", "Atomic number", "Viscosity", "Vapor pressure", "Boiling point"],
+        ["Liquids keep a definite volume because:", "Attractions are strong enough to hold molecules close together", "They have no attractions", "Molecules are far apart", "They are always ionic"],
+        ["When steam condenses to water, heat is:", "Released", "Absorbed", "Unchanged", "Destroyed"],
+        ["Compared with gases, liquids are:", "Denser and less compressible", "Less dense and more compressible", "Equal in density", "More compressible"]
+      ]
+    },
+    {
+      title: "Vaporization, evaporation, volatility and vapor pressure",
+      html: `
+<table>
+<tr><th>Vaporization</th><th>Evaporation</th></tr>
+<tr><td><b>Non-spontaneous</b> change of a liquid or solid to gas (e.g. boiling water to steam)</td><td><b>Spontaneous</b> escape of particles from the <b>surface</b> of a <b>non-boiling</b> liquid, below the boiling point</td></tr>
+</table>
+<p>To escape, molecules must overcome the IMFs. The covalent bonds stay intact.</p>
+<h3>Volatility</h3>
+<ul>
+<li><b>Volatile</b>: evaporates easily at normal temperature; <b>weaker IMFs</b>. Examples: gasoline, <b>acetone</b>, butyl acetate, alcohol.</li>
+<li><b>Nonvolatile</b>: hard to vaporize; <b>stronger IMFs</b>. Examples: salt, sugar, <b>glycerin</b>.</li>
+</ul>
+<h3>Vapor pressure</h3>
+<ul>
+<li>The pressure of the <b>vapor above</b> a liquid or solid in a <b>closed container</b>.</li>
+<li>At first evaporation &gt; condensation; then they become equal → <b>dynamic equilibrium</b>, so vapor pressure becomes constant.</li>
+<li><b>Weaker IMFs → higher vapor pressure</b>, lower boiling point.</li>
+</ul>`,
+      quiz: [
+        ["Evaporation occurs:", "At the surface, below the boiling point", "Only at the boiling point", "Inside a solid", "Only under pressure"],
+        ["Which liquid is more volatile?", "Acetone", "Glycerin", "Water", "Honey"],
+        ["Volatile substances have:", "Weaker intermolecular forces", "Stronger intermolecular forces", "No molecules", "Ionic bonds"],
+        ["At dynamic equilibrium in a closed container:", "Rates of evaporation and condensation are equal", "Evaporation stops", "Condensation stops", "All liquid becomes gas"],
+        ["A liquid with weaker IMFs has a:", "Higher vapor pressure", "Lower vapor pressure", "Higher boiling point", "Higher viscosity"]
+      ]
+    },
+    {
+      title: "Density, compressibility, diffusion, viscosity, surface tension, capillary action",
+      html: `
+<ul>
+<li><b>Density</b>: liquids are hundreds of times denser than gases. Liquids are measured in <b>g/cm<sup>3</sup> or g/mL</b>, gases in <b>g/L</b>. <b>Water becomes less dense when it freezes</b>, so ice floats. Used in centrifuging blood.</li>
+<li><b>Compressibility</b>: liquids are much less compressible than gases because their particles are already close.</li>
+<li><b>Diffusion</b>: net spread from high to low concentration. <b>Slower in liquids than in gases.</b> Example: O<sub>2</sub> moving from the alveoli into the blood.</li>
+<li><b>Fluid</b>: flows and takes the shape of its container (liquids and gases).</li>
+<li><b>Viscosity</b>: resistance to flow; <b>stronger IMFs → higher viscosity</b> (honey vs water).</li>
+<li><b>Surface tension</b>: from attractions between liquid particles. Stronger attraction gives higher surface tension. <b>Water is high</b> (hydrogen bonds), so drops form spheres.</li>
+<li><b>Capillary action</b>: liquid moving up narrow tubes. <b>Cohesion</b> = attraction to the same substance; <b>adhesion</b> = attraction to a different substance (glass).</li>
+</ul>`,
+      quiz: [
+        ["The density of liquids is usually measured in:", "g/mL or g/cm³", "g/L only", "mol/L", "kJ/mol"],
+        ["Ice floats on water because water:", "Becomes less dense when it solidifies", "Becomes denser when frozen", "Has no hydrogen bonds", "Is a gas"],
+        ["Diffusion in liquids compared with gases is:", "Slower", "Faster", "The same", "Impossible"],
+        ["Water has high surface tension because of:", "Hydrogen bonds", "London forces only", "Ionic bonds", "Low density"],
+        ["Attraction between water and the glass wall of a tube is:", "Adhesion", "Cohesion", "Viscosity", "Evaporation"]
+      ]
+    },
+    {
+      title: "Solids: crystalline, amorphous, polycrystalline, and types of crystalline solids",
+      html: `
+<ul>
+<li><b>Crystalline</b>: a regular, repeating 3-D pattern (e.g. NaCl).</li>
+<li><b>Amorphous</b> ("without form"): <b>no long-range order</b>, but still has a visible shape. Examples: <b>glass</b>, metallic glasses, gels, rubber, cotton candy.</li>
+<li><b>Polycrystalline</b>: many small crystals (grains), each regular but <b>randomly oriented</b> (e.g. iron and steel).</li>
+<li><b>Non-molecular solids</b> (metallic and ionic) are held by strong electrostatic forces: metals have cations in a <b>sea of delocalized electrons</b>; ionic solids have cations and anions.</li>
+</ul>
+<table>
+<tr><th>Type</th><th>Particles</th><th>Attractions</th><th>Properties</th><th>Examples</th></tr>
+<tr><td><b>Ionic</b></td><td>Ions</td><td>Ionic bonds</td><td>Hard, brittle, conducts only as a liquid, high melting point</td><td>NaCl, Al<sub>2</sub>O<sub>3</sub></td></tr>
+<tr><td><b>Metallic</b></td><td>Electropositive atoms</td><td>Metallic bonds</td><td>Shiny, malleable, ductile, conducts heat and electricity well</td><td>Cu, Fe, Ti, Pb</td></tr>
+<tr><td><b>Covalent network</b></td><td>Electronegative atoms</td><td>Covalent bonds</td><td><b>Very hard</b>, not conductive, very high melting point</td><td>Diamond, SiO<sub>2</sub>, SiC</td></tr>
+<tr><td><b>Molecular</b></td><td>Molecules</td><td>IMFs</td><td>Variable hardness, not conductive, <b>low melting point</b></td><td>Sucrose (table sugar)</td></tr>
+</table>`,
+      quiz: [
+        ["Glass is an example of a(n):", "Amorphous solid", "Crystalline solid", "Ionic solid", "Metallic solid"],
+        ["A solid made of many small randomly oriented crystals is:", "Polycrystalline", "Amorphous", "Molecular", "A liquid"],
+        ["Which solid conducts electricity as a liquid but not as a solid?", "Ionic (e.g. NaCl)", "Metallic", "Covalent network", "Molecular"],
+        ["Diamond is an example of a:", "Covalent network solid", "Molecular solid", "Ionic solid", "Metallic solid"],
+        ["Table sugar (sucrose) is a:", "Molecular solid with a low melting point", "Metallic solid", "Ionic solid", "Covalent network solid"]
+      ]
+    }
+  ],
+  review: [
+    ["Intermolecular forces are mainly:", "Electrostatic", "Nuclear", "Magnetic only", "Gravitational"],
+    ["Covalent bonds determine:", "Molecular shape and chemical properties", "Only boiling point", "Only viscosity", "Only surface tension"],
+    ["Which state has low density, indefinite shape and indefinite volume?", "Gas", "Liquid", "Solid", "Crystal"],
+    ["Gas particles move:", "Very quickly with vibrational, rotational and translational motion", "Only by vibration", "Not at all", "Slowly"],
+    ["Substances with dipole–dipole attractions tend to have ___ boiling points than nonpolar molecules of similar size.", "Higher", "Lower", "The same", "No"],
+    ["The weakest of the three IMFs is:", "London dispersion", "Hydrogen bonding", "Dipole–dipole", "They are all equal"],
+    ["Helium atoms in liquid helium are held together by:", "London dispersion forces", "Hydrogen bonds", "Ionic bonds", "Covalent bonds"],
+    ["Ethanol and water mix in all proportions mainly because both can:", "Form hydrogen bonds", "Conduct electricity", "Form ionic lattices", "Act as metals"],
+    ["Viscosity is:", "A fluid's resistance to flow", "Ease of evaporation", "Density in g/L", "Attraction to glass"],
+    ["Honey flows more slowly than water because it has:", "Higher viscosity", "Lower viscosity", "Lower density", "Higher volatility"],
+    ["Vaporization is described as:", "A non-spontaneous change of liquid or solid to gas", "A spontaneous surface process only", "Freezing", "Condensation"],
+    ["Glycerin is:", "Nonvolatile", "Very volatile", "A gas", "Ionic"],
+    ["Vapor pressure is produced by:", "Vapor molecules above a liquid in a closed container", "The liquid's weight", "The container walls", "Ions in solution"],
+    ["Density of gases is measured in:", "g/L", "g/mL", "g/cm³", "mol/L"],
+    ["Oxygen moves from the alveoli into the blood by:", "Diffusion", "Capillary action", "Condensation", "Evaporation"],
+    ["Cohesion is attraction between:", "Molecules of the same substance", "Different substances", "Ions only", "A liquid and glass"],
+    ["A liquid forms roughly spherical drops because of:", "Surface tension", "Viscosity", "Diffusion", "Compressibility"],
+    ["Crystalline solids have:", "A regular repeating 3-D structure", "No order", "Random grains only", "No shape"],
+    ["Metals conduct electricity because of:", "A sea of delocalized electrons", "Hydrogen bonds", "Free protons", "London forces"],
+    ["Which solid type is very hard with a very high melting point and does not conduct?", "Covalent network", "Molecular", "Metallic", "Ionic liquid"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

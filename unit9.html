@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 9 – Solutions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "u9",
+  title: "Unit 9 · Solutions",
+  intro: `<p>What solutions are, how they differ from colloids and suspensions, what affects solubility (polarity, pressure, temperature, Henry's law), colligative properties, osmosis, and medical IV solutions.</p>`,
+  prev: ["unit8.html", "Previous Chapter"],
+  next: ["unit10.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Dissolution, solubility, solutions and their types",
+      html: `
+<ul>
+<li><b>Dissolution</b>: a solute (gas, liquid or solid) dissolves in a solvent to form a solution.</li>
+<li><b>Solvation</b>: the solvent <b>surrounds</b> the solute.</li>
+<li><b>Solubility</b>: the <b>maximum</b> concentration of solute that dissolves in a given amount of solvent at a given temperature (forms a saturated solution).</li>
+<li><b>Solution</b>: a <b>homogeneous</b> mixture in a single phase. Components: <b>solute</b> and <b>solvent</b>. Solute particles are <b>0.01–1 nm</b>.</li>
+</ul>
+<table>
+<tr><th>Solution phase</th><th>Solute</th><th>Solvent</th><th>Example</th></tr>
+<tr><td>Gas</td><td>Gas</td><td>Gas</td><td>Oxygen in nitrogen (air)</td></tr>
+<tr><td rowspan="3">Liquid</td><td>Gas</td><td>Liquid</td><td>Soda water (CO<sub>2</sub> in water)</td></tr>
+<tr><td>Liquid</td><td>Liquid</td><td>Ethanol in water</td></tr>
+<tr><td>Solid</td><td>Liquid</td><td>Salt water, sugar water</td></tr>
+<tr><td rowspan="3">Solid</td><td>Liquid</td><td>Solid</td><td><b>Dental amalgam</b> (mercury in silver or gold)</td></tr>
+<tr><td>Solid</td><td>Solid</td><td>Alloys (copper and iron)</td></tr>
+<tr><td>Gas</td><td>Solid</td><td>Hydrogen in palladium</td></tr>
+</table>`,
+      quiz: [
+        ["A solution is a:", "Homogeneous mixture in a single phase", "Heterogeneous mixture", "Pure element", "Suspension"],
+        ["The particle size of a solute in a true solution is about:", "0.01–1 nm", "1–1000 nm", "Over 1000 nm", "1 mm"],
+        ["Dental amalgam (mercury in silver) is a:", "Solid solution (liquid in solid)", "Gaseous solution", "Suspension", "Colloid"],
+        ["Soda water is a solution of:", "A gas in a liquid", "A solid in a solid", "A liquid in a gas", "A solid in a gas"],
+        ["Surrounding solute particles with solvent molecules is called:", "Solvation", "Filtration", "Sedimentation", "Condensation"]
+      ]
+    },
+    {
+      title: "Suspensions, colloids and comparison",
+      html: `
+<ul>
+<li><b>Suspension</b>: heterogeneous; particles <b>&gt; 1000 nm</b> that <b>settle out</b> (gravity) unless stirred; separated by <b>filtering</b>. Examples: flour in water, chalk in water.</li>
+<li><b>Colloid</b>: particles <b>1–1000 nm</b> that <b>stay evenly dispersed</b> and don't settle.</li>
+</ul>
+<p><b>Colloid types:</b> <b>sol</b> (solid in liquid) · <b>gel</b> (solid network through a liquid, e.g. gelatin) · <b>liquid emulsion</b> (liquid in liquid) · <b>solid emulsion</b> (liquid in solid) · <b>foam</b> (gas trapped in liquid or solid) · <b>aerosol</b> (liquid or solid in a gas).</p>
+<table>
+<tr><th></th><th>Solution</th><th>Colloid</th><th>Suspension</th></tr>
+<tr><td>Mixture</td><td>Homogeneous</td><td>Heterogeneous</td><td>Heterogeneous</td></tr>
+<tr><td>Particle size</td><td>0.01–1 nm</td><td>1–1000 nm</td><td>&gt;1000 nm</td></tr>
+<tr><td>On standing</td><td>Don't separate</td><td>Stay suspended</td><td><b>Settle out</b></td></tr>
+<tr><td>Filtration</td><td><b>Can't</b> be separated</td><td>Micro/nano filters</td><td>Can be separated</td></tr>
+<tr><td>Light</td><td>Don't scatter</td><td>Scatter (<b>Tyndall effect</b>)</td><td>Scatter</td></tr>
+</table>
+<div class="box"><b>Tyndall effect</b>The headlight beam you can see on a foggy night: fog is a colloid scattering the light.</div>`,
+      quiz: [
+        ["Chalk mixed in water that settles at the bottom is a:", "Suspension", "Solution", "Colloid", "Alloy"],
+        ["Colloid particles range from:", "1 to 1000 nm", "0.01 to 1 nm", "Over 1000 nm", "1 to 10 mm"],
+        ["The Tyndall effect (scattering light) is shown by:", "Colloids", "True solutions only", "Pure water", "Noble gases"],
+        ["Gelatin is an example of a:", "Gel", "Aerosol", "Foam", "Suspension"],
+        ["Small liquid or solid particles dispersed in a gas form a(n):", "Aerosol", "Gel", "Sol", "Emulsion"]
+      ]
+    },
+    {
+      title: "Saturation, factors affecting solubility, like dissolves like",
+      html: `
+<ul>
+<li><b>Saturated</b>: holds the <b>maximum</b> dissolved solute.</li>
+<li><b>Unsaturated</b>: holds <b>less</b> than saturated.</li>
+<li><b>Supersaturated</b>: holds <b>more</b> than a saturated solution at that temperature (unstable).</li>
+</ul>
+<p><b>Factors affecting solubility:</b> polarity of solute and solvent · concentration · temperature · <b>pressure (for gases)</b>.</p>
+<h3>Solute–solvent interactions</h3>
+<ul>
+<li><b>Ionic compounds in water</b>: polar water molecules surround the ions and pull them away from the crystal (e.g. CuSO<sub>4</sub>·5H<sub>2</sub>O).</li>
+<li><b>Ionic compounds in nonpolar solvents</b> (CCl<sub>4</sub>, toluene): <b>not soluble</b>, because the attraction is too weak. <b>"Like dissolves like."</b></li>
+<li><b>Immiscible</b> liquids don't mix (oil and water). <b>Miscible</b> liquids mix in any proportion:
+<ul><li>Nonpolar + nonpolar: benzene and CCl<sub>4</sub> (weak London forces).</li><li>Polar + polar: ethanol and water (–OH groups form hydrogen bonds).</li></ul></li>
+</ul>`,
+      quiz: [
+        ["A solution containing more dissolved solute than a saturated solution at that temperature is:", "Supersaturated", "Unsaturated", "Dilute", "Saturated"],
+        ["Why is NaCl not soluble in CCl₄?", "CCl₄ is nonpolar and can't attract the ions strongly enough", "CCl₄ is too polar", "NaCl is nonpolar", "CCl₄ is a gas"],
+        ["Oil and water are:", "Immiscible", "Miscible", "A true solution", "An alloy"],
+        ["Ethanol and water are miscible because:", "The OH group in ethanol forms hydrogen bonds with water", "Both are nonpolar", "Ethanol is ionic", "Water is nonpolar"],
+        ["\"Like dissolves like\" means:", "Polar dissolves polar and nonpolar dissolves nonpolar", "Everything dissolves in water", "Solids dissolve only solids", "Gases never dissolve"]
+      ]
+    },
+    {
+      title: "Pressure, Henry's law and temperature",
+      html: `
+<h3>Pressure</h3>
+<ul>
+<li>Little effect on the solubility of <b>liquids or solids</b>.</li>
+<li><b>Increasing pressure increases gas solubility</b> in liquids.</li>
+</ul>
+<h3>Henry's law</h3>
+<p>At <b>constant temperature</b>, the amount of gas that dissolves in a liquid is <b>proportional to the partial pressure</b> of the gas above the liquid.</p>
+<div class="formula">C = kP</div>
+<p>C = gas solubility · k = Henry's law constant · P = partial pressure of the gas.</p>
+<div class="box"><b>Example</b>An unopened soda is under high CO₂ pressure, so a lot of gas is dissolved. Open it, the pressure drops, and the gas bubbles out.</div>
+<h3>Temperature</h3>
+<ul>
+<li><b>Higher temperature → lower gas solubility</b>, because the molecules gain kinetic energy and escape.</li>
+<li><b>Higher temperature → higher solubility of solids</b> in liquids.</li>
+</ul>`,
+      quiz: [
+        ["Increasing pressure will:", "Increase the solubility of a gas in a liquid", "Decrease gas solubility", "Greatly change solid solubility", "Have no effect on gases"],
+        ["Henry's law is written as:", "C = kP", "M₁V₁ = M₂V₂", "pH = −log[H⁺]", "π = MRT only"],
+        ["Henry's law applies at constant:", "Temperature", "Volume only", "pH", "Mass"],
+        ["Increasing temperature usually:", "Decreases gas solubility", "Increases gas solubility", "Has no effect on gases", "Freezes the gas"],
+        ["Increasing temperature usually ___ the solubility of solids in liquids.", "Increases", "Decreases", "Does not change", "Eliminates"]
+      ]
+    },
+    {
+      title: "Colligative properties, osmosis and medical solutions",
+      html: `
+<p><b>Colligative properties</b> depend on the <b>concentration</b> of solute particles, <b>not their identity</b>:</p>
+<ul>
+<li><b>Vapor pressure lowering</b> (the solution's vapor pressure is lower than the pure solvent's).</li>
+<li><b>Boiling point elevation</b>.</li>
+<li><b>Freezing point depression</b>.</li>
+</ul>
+<h3>Osmosis</h3>
+<ul>
+<li><b>Osmosis</b>: flow of <b>solvent</b> from <b>lower</b> to <b>higher</b> solute concentration through a <b>semipermeable membrane</b> (lets some substances through but not others).</li>
+<li><b>Osmotic pressure</b>: the pressure needed to <b>stop</b> osmotic flow.</li>
+</ul>
+<div class="formula">π = MRT</div>
+<p>M = molar concentration · R = 0.08206 L·atm·mol<sup>−1</sup>·K<sup>−1</sup> · T in <b>kelvin</b>.</p>
+<h3>Medical solutions</h3>
+<table>
+<tr><th>Solution</th><th>Osmotic pressure vs body fluids</th><th>Effect on cells</th></tr>
+<tr><td><b>Hyperosmotic</b></td><td>Greater</td><td>Water leaves cells → cells <b>shrivel</b></td></tr>
+<tr><td><b>Hyposmotic</b></td><td>Less</td><td>Water enters cells → cells <b>burst</b></td></tr>
+<tr><td><b>Isosmotic / isotonic</b></td><td>Equal</td><td>No change; used for IV</td></tr>
+</table>
+<p><b>Isotonic saline = 0.9% (m/v)</b> = 0.9 g NaCl per 100 mL.</p>
+<div class="formula">% (m/v) = (grams of solute ÷ mL of solution) × 100</div>`,
+      quiz: [
+        ["Colligative properties depend on:", "The concentration of solute particles, not their identity", "The identity of the solute only", "The colour of the solution", "The container"],
+        ["Which is NOT a colligative property?", "Colour", "Boiling point elevation", "Freezing point depression", "Vapor pressure lowering"],
+        ["In osmosis, solvent flows from:", "Lower to higher solute concentration", "Higher to lower solute concentration", "Gas to liquid", "Solid to liquid"],
+        ["Red blood cells placed in a hyposmotic solution will:", "Swell and burst", "Shrivel", "Stay the same", "Freeze"],
+        ["Isotonic saline used in IV fluids is:", "0.9% (m/v) NaCl", "9% NaCl", "0.09% NaCl", "90% NaCl"]
+      ]
+    }
+  ],
+  review: [
+    ["Solubility is the:", "Maximum concentration of solute that dissolves at a given temperature", "Minimum amount of solvent", "Boiling point of a solution", "Colour of a solute"],
+    ["Air (oxygen in nitrogen) is an example of a:", "Gaseous solution", "Colloid", "Suspension", "Liquid solution"],
+    ["Hydrogen in palladium is a:", "Solid solution (gas in solid)", "Liquid solution", "Aerosol", "Foam"],
+    ["Particles in a suspension are:", "Over 1000 nm and settle out", "0.01–1 nm", "1–1000 nm and stay dispersed", "Atoms only"],
+    ["Which mixture cannot be separated by ordinary filtration?", "A true solution", "A suspension", "Chalk in water", "Flour in water"],
+    ["Whipped cream (gas trapped in a liquid) is a:", "Foam", "Aerosol", "Sol", "Gel"],
+    ["Liquid dispersed in a liquid is a:", "Liquid emulsion", "Solid emulsion", "Aerosol", "Gel"],
+    ["Which solution holds less solute than a saturated solution?", "Unsaturated", "Supersaturated", "Saturated", "Colloidal"],
+    ["The polarity of water is important for dissolving:", "Ionic compounds", "Oil", "Nonpolar waxes", "Noble gases"],
+    ["Benzene and carbon tetrachloride mix because both are:", "Nonpolar (London forces)", "Ionic", "Hydrogen-bonded", "Metals"],
+    ["A carbonated drink goes flat faster when warm because:", "Gas solubility decreases as temperature rises", "Gas solubility increases with temperature", "Pressure increases", "Sugar evaporates"],
+    ["Changes in pressure have very little effect on the solubility of:", "Liquids and solids in liquids", "Gases in liquids", "CO₂ in soda", "Oxygen in blood"],
+    ["In C = kP, P is the:", "Partial pressure of the gas", "Percent concentration", "Particle size", "Power of hydrogen"],
+    ["Adding salt to water raises its boiling point. This is:", "Boiling point elevation", "Freezing point elevation", "Vapor pressure increase", "Henry's law"],
+    ["A semipermeable membrane:", "Lets some substances pass but not others", "Lets everything pass", "Blocks everything", "Is a colloid"],
+    ["Osmotic pressure is the pressure needed to:", "Stop osmotic flow", "Start boiling", "Dissolve a gas", "Freeze the solvent"],
+    ["In π = MRT, T must be in:", "Kelvin", "Celsius", "Fahrenheit", "Seconds"],
+    ["Cells placed in a hyperosmotic solution will:", "Shrivel as they lose water", "Burst", "Stay the same", "Divide"],
+    ["What is the % (m/v) of 5 g glucose in 100 mL of solution?", "5%", "0.05%", "50%", "20%"],
+    ["How many grams of NaCl are in 500 mL of 0.9% (m/v) saline?", "4.5 g", "0.9 g", "45 g", "9 g"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

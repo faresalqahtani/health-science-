@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 6 – Stoichiometry and the Mole</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "u6",
+  title: "Unit 6 · Stoichiometry and the Mole",
+  intro: `<p>The maths of chemistry: moles, Avogadro's number, molar mass, molarity, dilution, mole ratios, limiting reactant, percent yield, percent composition, and empirical and molecular formulas. Every worked example from the slides is solved step by step.</p>`,
+  prev: ["index.html", "Home"],
+  next: ["unit7.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Solubility and concentration words",
+      html: `
+<ul>
+<li><b>Solubility</b>: the quantity of a substance that dissolves to form a <b>saturated</b> solution.</li>
+<li><b>Aqueous solution</b>: a solution where <b>water</b> is the solvent.</li>
+<li><b>Concentration</b>: how much solute is in a given volume or mass of solution.</li>
+<li><b>Dilute</b>: a <b>small</b> proportion of solute relative to solvent. <b>Concentrated</b>: a <b>large</b> proportion.</li>
+<li><b>Unsaturated</b>: more solute <b>will</b> dissolve. <b>Saturated</b>: <b>no more</b> solute will dissolve.</li>
+</ul>
+<div class="box"><b>Sugar in tea</b>Keep adding sugar and stirring. While it still disappears, the tea is unsaturated. When grains stay at the bottom, it's saturated.</div>`,
+      quiz: [
+        ["A solution in which water is the solvent is called:", "Aqueous", "Saturated", "Concentrated", "Colloidal"],
+        ["A solution in which no more solute will dissolve is:", "Saturated", "Unsaturated", "Dilute", "Aqueous"],
+        ["A solution with a small proportion of solute relative to solvent is:", "Dilute", "Concentrated", "Saturated", "Supersaturated"],
+        ["Concentration describes:", "The amount of solute in a given volume or mass of solution", "The colour of a solution", "The boiling point", "The number of atoms in a molecule"],
+        ["Solubility is the quantity of a substance that dissolves to form a:", "Saturated solution", "Dilute solution", "Suspension", "Colloid"]
+      ]
+    },
+    {
+      title: "The mole, Avogadro's number and molar mass",
+      html: `
+<ul>
+<li><b>Mole (mol)</b>: an SI unit that counts particles. 1 mole contains <b>Avogadro's number</b> of particles.</li>
+<li><b>Avogadro's number = 6.022 × 10<sup>23</sup></b> particles per mole.</li>
+<li><b>Relative molecular mass (M<sub>r</sub>)</b> = the sum of the relative atomic masses (A<sub>r</sub>) of all atoms in the formula.</li>
+<li><b>Molar mass</b> = the mass of 1 mole, in <b>g/mol</b>. It equals the M<sub>r</sub> in grams.</li>
+</ul>
+<h3>Worked examples</h3>
+<p>Ca(OH)<sub>2</sub> (Ca 40, O 16, H 1): 40 + (16×2) + (1×2) = <b>74 g/mol</b>.</p>
+<p>CaCl<sub>2</sub> (Ca 40, Cl 35.5): 40 + 71 = <b>111 g/mol</b>.</p>
+<p>Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> (Al 27, S 32, O 16): count Al 2, S 3, O 12 → 54 + 96 + 192 = <b>342 g/mol</b>.</p>
+<h3>The conversion triangle</h3>
+<div class="formula">moles = mass (g) ÷ molar mass</div><br>
+<div class="formula">mass = moles × molar mass</div><br>
+<div class="formula">particles = moles × 6.022×10²³</div>
+<div class="box"><b>Slide example</b>How many moles in 3.01 × 10<sup>23</sup> Ag atoms? 3.01×10<sup>23</sup> ÷ 6.022×10<sup>23</sup> = <b>0.500 mol</b>.</div>`,
+      quiz: [
+        ["Avogadro's number is:", "6.022 × 10²³", "6.022 × 10⁻²³", "3.01 × 10²³", "1.0 × 10⁻¹⁴"],
+        ["What is the molar mass of Ca(OH)₂? (Ca 40, O 16, H 1)", "74 g/mol", "57 g/mol", "58 g/mol", "112 g/mol"],
+        ["How many moles are in 1.2044 × 10²⁴ atoms?", "2.0 mol", "0.5 mol", "1.2 mol", "20 mol"],
+        ["The mass of one mole of water (Mr 18) is:", "18 g", "6.022 g", "1 g", "36 g"],
+        ["How many moles are in 36 g of water (Mr 18)?", "2 mol", "0.5 mol", "18 mol", "648 mol"]
+      ]
+    },
+    {
+      title: "Molarity",
+      html: `
+<p><b>Molarity (M)</b> = moles of solute per <b>litre</b> of solution (mol/L).</p>
+<div class="formula">M = moles ÷ volume (L)</div>   <div class="formula">moles = mass ÷ molar mass (GMW)</div>
+<div class="box"><b>Always convert mL → L first</b>500 cm³ = 500 mL = 0.500 L.</div>
+<h3>Slide examples, solved</h3>
+<ol>
+<li>0.25 mol KNO<sub>3</sub> in 500 cm<sup>3</sup> → 0.25 ÷ 0.500 = <b>0.50 M</b>.</li>
+<li>0.75 mol in 2.50 L → 0.75 ÷ 2.50 = <b>0.300 M</b>.</li>
+<li>25.0 g KBr (119 g/mol) in 750.0 mL → 25.0 ÷ 119 = 0.210 mol → 0.210 ÷ 0.750 = <b>0.280 M</b>.</li>
+<li>5.85 g NaCl (58.5 g/mol) in 250 mL → 0.100 mol ÷ 0.250 L = <b>0.400 M</b>.</li>
+<li>Volume of 0.5 M glucose holding 0.25 mol → V = 0.25 ÷ 0.5 = 0.5 L = <b>500 mL</b>.</li>
+</ol>`,
+      quiz: [
+        ["Molarity is defined as:", "Moles of solute per litre of solution", "Grams of solute per litre", "Moles of solvent per kg", "Grams per 100 mL"],
+        ["0.5 mol of NaCl is dissolved to make 2.0 L. The molarity is:", "0.25 M", "1.0 M", "4.0 M", "2.5 M"],
+        ["0.25 mol KNO₃ in 500 cm³ of solution gives:", "0.50 M", "0.125 M", "2.0 M", "0.25 M"],
+        ["How many moles are in 250 mL of a 2.0 M solution?", "0.50 mol", "500 mol", "8.0 mol", "0.125 mol"],
+        ["11.7 g NaCl (58.5 g/mol) in 1.0 L gives a molarity of:", "0.20 M", "2.0 M", "0.585 M", "11.7 M"]
+      ]
+    },
+    {
+      title: "Dilution and dilution factor",
+      html: `
+<p>A <b>stock solution</b> is a concentrated solution that is diluted to a lower concentration for use.</p>
+<div class="formula">M₁V₁ = M₂V₂</div>
+<h3>Slide example</h3>
+<p>Prepare 500 mL of 0.200 M NaOH from 1.5 M stock: V₁ = (0.200 × 500) ÷ 1.5 = <b>66.7 mL</b> of stock, then add water up to <b>500 mL</b>.</p>
+<p>100 mL of 2 M glucose diluted to 200 mL → M₂ = (2 × 100) ÷ 200 = <b>1 M</b>.</p>
+<h3>Dilution factor (DF)</h3>
+<div class="formula">DF = final volume ÷ solute (initial) volume</div>
+<ul>
+<li>DF 10 = a <b>1:10</b> dilution = 1 part solute + 9 parts diluent.</li>
+<li>300 µL of a 1:250 dilution: solute = 300 ÷ 250 = <b>1.2 µL</b> stock + 298.8 µL diluent.</li>
+<li>200 µL of a 1:10 dilution: solute = 200 ÷ 10 = <b>20 µL</b> stock + 180 µL diluent.</li>
+</ul>`,
+      quiz: [
+        ["The dilution formula is:", "M₁V₁ = M₂V₂", "PV = nRT", "pH = −log[H⁺]", "C = kP"],
+        ["100 mL of 2 M glucose is diluted to 200 mL. The new concentration is:", "1 M", "4 M", "0.5 M", "2 M"],
+        ["A 1:10 dilution means:", "1 part solute + 9 parts diluent", "1 part solute + 10 parts diluent", "10 parts solute + 1 part diluent", "1 part solute + 1 part diluent"],
+        ["To make 200 µL of a 1:10 dilution, you need how much stock?", "20 µL", "2 µL", "10 µL", "180 µL"],
+        ["How much 1.5 M NaOH is needed to make 500 mL of 0.200 M NaOH?", "66.7 mL", "375 mL", "150 mL", "6.67 mL"]
+      ]
+    },
+    {
+      title: "Reaction stoichiometry and mole ratios",
+      html: `
+<ul>
+<li>The <b>coefficients</b> in a balanced equation give the relative amounts <b>in moles</b>.</li>
+<li><b>Reaction stoichiometry</b> = the numerical relationships between amounts in a balanced equation. It predicts how much product forms, or how much reactant is needed.</li>
+<li>A <b>mole ratio</b> is a conversion factor between the moles of any two substances, read directly from the balanced equation.</li>
+</ul>
+<div class="box"><b>Example: 2H₂ + O₂ → 2H₂O</b>Mole ratios: 2 mol H₂ : 1 mol O₂ : 2 mol H₂O. So 4 mol H₂ needs 2 mol O₂ and makes 4 mol H₂O.</div>
+<p><b>Path for grams-to-grams problems:</b> grams A → moles A → (mole ratio) → moles B → grams B.</p>`,
+      quiz: [
+        ["The coefficients in a balanced equation give the relative amounts in:", "Moles", "Grams", "Litres only", "Atoms of one element only"],
+        ["In 2H₂ + O₂ → 2H₂O, how many moles of O₂ react with 6 mol H₂?", "3 mol", "6 mol", "12 mol", "2 mol"],
+        ["In 2H₂ + O₂ → 2H₂O, the mole ratio of H₂ to H₂O is:", "1 : 1", "2 : 1", "1 : 2", "4 : 1"],
+        ["A mole ratio is obtained from:", "The balanced chemical equation", "The periodic table only", "The pH scale", "Henry's law"],
+        ["Stoichiometry allows us to:", "Predict amounts of products from amounts of reactants", "Measure pH", "Find oxidation numbers", "Measure viscosity"]
+      ]
+    },
+    {
+      title: "Limiting reactant and percent yield",
+      html: `
+<ul>
+<li><b>Limiting reactant</b>: the reactant that is <b>used up first</b> and limits the amount of product.</li>
+<li><b>Excess reactant</b>: the one <b>left over</b>.</li>
+</ul>
+<p><b>Steps:</b> 1. Balance the equation → 2. Convert masses to moles → 3. Compare using the mole ratio → 4. Use the limiting reactant to calculate products.</p>
+<div class="box"><b>Slide example: CuO + 2HCl → CuCl₂ + H₂O</b>24.5 g CuO ÷ 79 = 0.31 mol · 2.58 g HCl ÷ 36 = 0.07 mol. 0.31 mol CuO would need 0.62 mol HCl, but there is only 0.07 mol, so <b>HCl is limiting</b> and CuO is in excess. (Only 0.035 mol CuO reacts.)</div>
+<h3>Percent yield</h3>
+<div class="formula">% yield = (actual ÷ theoretical) × 100</div>
+<ul>
+<li><b>Theoretical yield</b> = the maximum possible product. <b>Actual yield</b> = what was really obtained.</li>
+<li>50 g expected, 40 g obtained → <b>80%</b>.</li>
+<li>80 g theoretical, 60 g actual → <b>75%</b>.</li>
+<li>200 g theoretical at 90% → actual = <b>180 g</b>.</li>
+</ul>`,
+      quiz: [
+        ["The limiting reactant is the reactant that:", "Is used up first and limits the product", "Is left over", "Has the largest mass", "Is always a gas"],
+        ["In the slide example (24.5 g CuO + 2.58 g HCl), the limiting reactant is:", "HCl", "CuO", "CuCl₂", "H₂O"],
+        ["A reaction expected to give 50 g gives 40 g. The percent yield is:", "80%", "125%", "40%", "90%"],
+        ["Theoretical yield 200 g, percent yield 90%. The actual yield is:", "180 g", "222 g", "90 g", "200 g"],
+        ["The maximum amount of product that can be formed is the:", "Theoretical yield", "Actual yield", "Percent yield", "Excess reactant"]
+      ]
+    },
+    {
+      title: "Percent composition",
+      html: `
+<div class="formula">% element = (total A<sub>r</sub> of that element ÷ M<sub>r</sub>) × 100</div>
+<h3>Slide examples, solved</h3>
+<ul>
+<li><b>Ca in CaCO<sub>3</sub></b>: M<sub>r</sub> = 40 + 12 + 48 = 100 → 40 ÷ 100 = <b>40%</b>.</li>
+<li><b>Fe in Fe<sub>2</sub>O<sub>3</sub></b>: M<sub>r</sub> = 112 + 48 = 160 → 112 ÷ 160 = <b>70%</b>.</li>
+<li><b>Aspirin C<sub>9</sub>H<sub>8</sub>O<sub>4</sub></b>: M<sub>r</sub> = 108 + 8 + 64 = 180 → C <b>60.0%</b>, H <b>4.4%</b>, O <b>35.6%</b>.</li>
+<li><b>From masses</b>: a 12.04 g sample with 7.34 g C, 1.85 g H, 2.85 g N → C 61.0%, H 15.4%, N 23.7%.</li>
+</ul>
+<div class="box"><b>Check</b>The percentages of all the elements should add up to about 100%.</div>`,
+      quiz: [
+        ["What is the percentage of calcium in CaCO₃? (Ca 40, C 12, O 16)", "40%", "12%", "48%", "60%"],
+        ["What is the percentage of iron in Fe₂O₃? (Fe 56, O 16)", "70%", "35%", "30%", "56%"],
+        ["What is the percentage of oxygen in water, H₂O? (H 1, O 16)", "88.9%", "11.1%", "50%", "16%"],
+        ["The percent composition formula is:", "(Total Ar of the element ÷ Mr) × 100", "Mr ÷ Ar", "(Actual ÷ theoretical) × 100", "Moles ÷ volume"],
+        ["What is the percentage of carbon in aspirin, C₉H₈O₄ (Mr 180)?", "60%", "45%", "35.6%", "4.4%"]
+      ]
+    },
+    {
+      title: "Empirical and molecular formulas",
+      html: `
+<ul>
+<li><b>Empirical formula</b>: the <b>simplest whole-number ratio</b> of atoms.</li>
+<li><b>Molecular formula</b>: the <b>actual</b> number of atoms in the molecule.</li>
+<li>Glucose: molecular C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → empirical <b>CH<sub>2</sub>O</b>.</li>
+</ul>
+<h3>Empirical → molecular</h3>
+<div class="formula">n = M<sub>r</sub> of compound ÷ mass of empirical formula</div>
+<ul>
+<li>CH<sub>2</sub> (mass 14), M<sub>r</sub> 42 → n = 3 → <b>C<sub>3</sub>H<sub>6</sub></b>.</li>
+<li>CH<sub>2</sub>O (mass 30), M<sub>r</sub> 180 → n = 6 → <b>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></b>.</li>
+<li>NO<sub>2</sub> (mass 46), M<sub>r</sub> 92 → n = 2 → <b>N<sub>2</sub>O<sub>4</sub></b>.</li>
+</ul>
+<p>Other examples from the slides: H<sub>2</sub>O<sub>2</sub> → empirical HO · C<sub>6</sub>H<sub>6</sub> (benzene) → CH · H<sub>2</sub>O → H<sub>2</sub>O (already simplest).</p>`,
+      quiz: [
+        ["The empirical formula of glucose (C₆H₁₂O₆) is:", "CH₂O", "C₆H₁₂O₆", "C₂H₄O₂", "CHO"],
+        ["Empirical formula CH₂, Mr 42. The molecular formula is:", "C₃H₆", "C₂H₄", "CH₂", "C₄H₈"],
+        ["Empirical formula NO₂, Mr 92. The molecular formula is:", "N₂O₄", "NO₂", "N₃O₆", "N₄O₈"],
+        ["The empirical formula of benzene, C₆H₆, is:", "CH", "C₆H₆", "C₃H₃", "C₂H₂"],
+        ["The empirical formula is the:", "Simplest whole-number ratio of atoms", "Actual number of atoms", "Mass of one mole", "Number of moles per litre"]
+      ]
+    }
+  ],
+  review: [
+    ["One mole of any substance contains:", "6.022 × 10²³ particles", "1 gram", "22.4 particles", "100 particles"],
+    ["What is the molar mass of CaCl₂? (Ca 40, Cl 35.5)", "111 g/mol", "75.5 g/mol", "142 g/mol", "40 g/mol"],
+    ["How many oxygen atoms are in one formula unit of Al₂(SO₄)₃?", "12", "4", "7", "3"],
+    ["How many moles are in 3.01 × 10²³ atoms of Ag?", "0.500 mol", "2.0 mol", "1.0 mol", "0.301 mol"],
+    ["What mass of NaCl (58.5 g/mol) is in 2.0 mol?", "117 g", "29.25 g", "58.5 g", "60.5 g"],
+    ["What is the molarity of 25.0 g KBr (119 g/mol) in 750.0 mL?", "0.280 M", "0.0333 M", "0.210 M", "3.57 M"],
+    ["What volume of 0.5 M glucose contains 0.25 mol?", "500 mL", "125 mL", "2000 mL", "50 mL"],
+    ["How many grams of NaCl (58.5 g/mol) are needed for 1.0 L of a 500 mM solution?", "29.25 g", "58.5 g", "117 g", "500 g"],
+    ["A stock solution is:", "A concentrated solution diluted for actual use", "A saturated suspension", "A colloid", "Pure water"],
+    ["Make 300 µL of a 1:250 dilution. The diluent volume is:", "298.8 µL", "1.2 µL", "250 µL", "300 µL"],
+    ["Dilution factor equals:", "Final volume ÷ initial (solute) volume", "Initial volume ÷ final volume", "Moles ÷ litres", "Mass ÷ volume"],
+    ["In 2H₂ + O₂ → 2H₂O, 5 mol O₂ produces how much H₂O?", "10 mol", "5 mol", "2.5 mol", "20 mol"],
+    ["The substance not completely used up in a reaction is the:", "Excess reactant", "Limiting reactant", "Catalyst", "Product"],
+    ["Which is the correct order to find a limiting reactant?", "Balance → convert to moles → compare mole ratios → calculate product", "Calculate product → balance → convert", "Convert to grams → guess → balance", "Measure pH → balance → convert"],
+    ["Theoretical yield 80 g, actual 60 g. The percent yield is:", "75%", "133%", "60%", "80%"],
+    ["What is the percentage of hydrogen in aspirin, C₉H₈O₄ (Mr 180)?", "4.4%", "8%", "60%", "35.6%"],
+    ["A 12.04 g sample contains 7.34 g C. The % C is:", "61.0%", "73.4%", "15.4%", "23.7%"],
+    ["Empirical formula CH₂O, Mr 180. The molecular formula is:", "C₆H₁₂O₆", "C₃H₆O₃", "CH₂O", "C₂H₄O₂"],
+    ["The empirical formula of hydrogen peroxide, H₂O₂, is:", "HO", "H₂O₂", "H₂O", "OH₂"],
+    ["What is the relative formula mass of H₂SO₄? (H 1, S 32, O 16)", "98", "49", "96", "50"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

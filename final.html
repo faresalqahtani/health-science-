@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Practice – Chemistry for Health Sciences</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "final",
+  title: "Final Exam Practice",
+  intro: `<p>50 new multiple-choice questions mixing Units 6–10, many with calculations, then 20 short-answer questions with full worked answers.</p>
+<div class="box"><b>Jump to</b><a href="#mcq">50 MCQ</a> · <a href="#short">20 Short answers</a></div>`,
+  prev: ["unit10.html", "Previous Chapter"],
+  next: ["index.html", "Back to Home"],
+  finalQuiz: [
+    ["How many molecules are in 0.25 mol of CO₂?", "1.51 × 10²³", "6.022 × 10²³", "2.41 × 10²⁴", "0.25 × 10²³"],
+    ["What is the molar mass of NaOH? (Na 23, O 16, H 1)", "40 g/mol", "39 g/mol", "24 g/mol", "56 g/mol"],
+    ["How many moles are in 20 g of NaOH (40 g/mol)?", "0.5 mol", "2 mol", "800 mol", "20 mol"],
+    ["What mass of glucose (180 g/mol) is in 0.1 mol?", "18 g", "1800 g", "1.8 g", "180 g"],
+    ["What is the molarity of 2.0 mol of solute in 500 mL of solution?", "4.0 M", "1.0 M", "0.25 M", "2.0 M"],
+    ["What is the molarity of 4.0 g NaOH (40 g/mol) in 250 mL?", "0.40 M", "0.10 M", "1.6 M", "4.0 M"],
+    ["50 mL of 6 M HCl is diluted to 300 mL. The new concentration is:", "1 M", "36 M", "0.5 M", "2 M"],
+    ["How much 10 M stock is needed for 1 L of 0.5 M solution?", "50 mL", "500 mL", "5 mL", "20 mL"],
+    ["A lab makes a 1:5 dilution with 2 mL of serum. The final volume is:", "10 mL", "7 mL", "2.5 mL", "5 mL"],
+    ["In N₂ + 3H₂ → 2NH₃, how many moles of NH₃ form from 6 mol H₂?", "4 mol", "2 mol", "6 mol", "12 mol"],
+    ["In N₂ + 3H₂ → 2NH₃, 2 mol N₂ reacts with 3 mol H₂. The limiting reactant is:", "H₂", "N₂", "NH₃", "Neither"],
+    ["A reaction should produce 25 g of aspirin but gives 20 g. The percent yield is:", "80%", "125%", "20%", "5%"],
+    ["A reaction has 85% yield and a theoretical yield of 40 g. The actual yield is:", "34 g", "47 g", "85 g", "40 g"],
+    ["What is the percentage of nitrogen in NH₃? (N 14, H 1)", "82.4%", "17.6%", "14%", "50%"],
+    ["What is the percentage of carbon in CO₂? (C 12, O 16)", "27.3%", "72.7%", "12%", "50%"],
+    ["A compound has empirical formula CH and Mr 78. The molecular formula is:", "C₆H₆", "C₂H₂", "C₃H₃", "CH"],
+    ["The empirical formula of C₄H₁₀ is:", "C₂H₅", "C₄H₁₀", "CH₂", "C₂H₄"],
+    ["In 2Mg + O₂ → 2MgO, magnesium is:", "Oxidized (it loses electrons)", "Reduced", "Unchanged", "The oxidizing agent"],
+    ["In 2Mg + O₂ → 2MgO, the oxidizing agent is:", "O₂", "Mg", "MgO", "None"],
+    ["What is the oxidation number of Mn in KMnO₄? (K +1, O −2)", "+7", "+4", "+2", "−1"],
+    ["What is the oxidation number of N in HNO₃?", "+5", "+3", "−3", "+1"],
+    ["What is the oxidation number of Cr in Cr₂O₇²⁻?", "+6", "+7", "+12", "+3"],
+    ["In Fe²⁺ → Fe³⁺ + e⁻, iron is:", "Oxidized", "Reduced", "A radical", "Unchanged"],
+    ["To balance Fe³⁺ + e⁻ → Fe²⁺ with Zn → Zn²⁺ + 2e⁻, the iron half-reaction is multiplied by:", "2", "3", "1", "6"],
+    ["How many valence electrons does oxygen (Group 6A) show in its Lewis symbol?", "6", "8", "2", "16"],
+    ["Free radicals are highly reactive because they have:", "An unpaired electron", "A full octet", "No electrons", "A positive nucleus only"],
+    ["Which substance has only London dispersion forces between its molecules?", "CH₄", "H₂O", "NH₃", "HF"],
+    ["Which has the highest boiling point due to hydrogen bonding?", "H₂O", "H₂S", "CH₄", "Ne"],
+    ["Rubbing alcohol cools your skin quickly because it:", "Is volatile and evaporates easily", "Has strong hydrogen bonding like glycerin", "Is a solid", "Has high viscosity"],
+    ["A liquid with a high vapor pressure at room temperature likely has:", "Weak IMFs and a low boiling point", "Strong IMFs and a high boiling point", "Ionic bonding", "No molecules"],
+    ["Water rising in a thin glass tube is due to:", "Capillary action (adhesion and cohesion)", "Evaporation", "Compressibility", "Henry's law"],
+    ["Blood components are separated by centrifugation mainly based on:", "Density", "Colour", "Volatility", "Conductivity"],
+    ["Which solid is shiny, malleable and conducts electricity well?", "Copper (metallic)", "NaCl (ionic)", "Diamond (covalent network)", "Sugar (molecular)"],
+    ["Salt (NaCl) conducts electricity:", "When melted or dissolved, not as a solid", "Only as a solid", "Never", "Always"],
+    ["Milk scatters a light beam. Milk is a:", "Colloid", "True solution", "Suspension that settles", "Pure substance"],
+    ["Muddy river water left to stand forms a layer at the bottom. It is a:", "Suspension", "Solution", "Colloid", "Alloy"],
+    ["Fog is an example of a(n):", "Aerosol", "Gel", "Solid emulsion", "Alloy"],
+    ["Why does iodine dissolve in CCl₄ but not well in water?", "Iodine and CCl₄ are both nonpolar (like dissolves like)", "Iodine is ionic", "Water is nonpolar", "CCl₄ forms hydrogen bonds"],
+    ["Divers get decompression sickness because under high pressure:", "More nitrogen dissolves in the blood (Henry's law)", "Less gas dissolves", "Blood freezes", "Water evaporates"],
+    ["Fish may struggle in warm water because:", "Less oxygen dissolves at higher temperature", "More oxygen dissolves", "Water becomes denser", "Pressure increases"],
+    ["Adding salt to icy roads works because of:", "Freezing point depression", "Boiling point elevation", "Henry's law", "Capillary action"],
+    ["A patient is given a hyposmotic IV by mistake. The red blood cells will:", "Swell and may burst", "Shrivel", "Not change", "Turn into crystals"],
+    ["Osmotic pressure of 0.1 M solution at 300 K (R = 0.08206):", "≈ 2.46 atm", "≈ 24.6 atm", "≈ 0.246 atm", "≈ 8.2 atm"],
+    ["How many grams of NaCl are needed for 1 L of 0.9% (m/v) saline?", "9 g", "0.9 g", "90 g", "0.09 g"],
+    ["HCl in water is a:", "Strong acid and strong electrolyte", "Weak acid", "Weak electrolyte", "Base"],
+    ["In NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, NH₃ acts as a Brønsted–Lowry:", "Base (proton acceptor)", "Acid (proton donor)", "Salt", "Indicator"],
+    ["The pH of a solution with [H⁺] = 1 × 10⁻⁹ M is:", "9 (basic)", "5 (acidic)", "−9", "7"],
+    ["A solution has pH 4. Its pOH is:", "10", "4", "14", "18"],
+    ["Blood pH is about 7.4. Blood is:", "Slightly basic", "Strongly acidic", "Neutral exactly", "Strongly basic"],
+    ["Which solution has the lowest conductivity?", "Glucose solution", "NaCl solution", "HCl solution", "KOH solution"]
+  ],
+  shortAnswers: [
+    ["Define the mole and state Avogadro's number.", "The mole is the SI unit for amount of substance; one mole contains Avogadro's number of particles, 6.022 × 10²³."],
+    ["Calculate the molarity of 25.0 g KBr (119 g/mol) dissolved in 750.0 mL of solution.", "moles = 25.0 ÷ 119 = 0.210 mol; V = 0.7500 L; M = 0.210 ÷ 0.750 = <b>0.280 M</b>."],
+    ["How would you prepare 500 mL of 0.200 M NaOH from a 1.5 M stock?", "M₁V₁ = M₂V₂ → V₁ = (0.200 × 500) ÷ 1.5 = <b>66.7 mL</b> of stock; add water to a final volume of 500 mL."],
+    ["Make 300 µL of a 1:250 dilution. Show the volumes.", "Solute = 300 ÷ 250 = <b>1.2 µL</b> stock; diluent = 300 − 1.2 = <b>298.8 µL</b>."],
+    ["Explain the limiting reactant using CuO + 2HCl → CuCl₂ + H₂O with 24.5 g CuO and 2.58 g HCl.", "CuO: 24.5 ÷ 79 = 0.31 mol. HCl: 2.58 ÷ 36 = 0.07 mol. 0.31 mol CuO would need 0.62 mol HCl but only 0.07 mol is present, so <b>HCl is limiting</b> and CuO is in excess (only 0.035 mol CuO reacts)."],
+    ["Define percent yield and calculate it for 60 g actual from 80 g theoretical.", "% yield = (actual ÷ theoretical) × 100 = (60 ÷ 80) × 100 = <b>75%</b>. Theoretical = maximum possible product; actual = product obtained."],
+    ["Calculate the percent composition of aspirin, C₉H₈O₄ (C 12, H 1, O 16).", "Mr = 108 + 8 + 64 = 180. C = 108/180 = <b>60.0%</b>; H = 8/180 = <b>4.4%</b>; O = 64/180 = <b>35.6%</b>."],
+    ["A compound has empirical formula NO₂ and molecular mass 92. Find the molecular formula.", "Empirical mass = 14 + 32 = 46; n = 92 ÷ 46 = 2 → <b>N₂O₄</b>."],
+    ["Define oxidation, reduction, oxidizing agent and reducing agent.", "Oxidation = loss of electrons (increase in oxidation number). Reduction = gain of electrons (decrease). Oxidizing agent = accepts electrons and is reduced. Reducing agent = donates electrons and is oxidized."],
+    ["Balance Al + H⁺ → Al³⁺ + H₂ by the half-reaction method.", "Oxidation: (Al → Al³⁺ + 3e⁻) × 2. Reduction: (2H⁺ + 2e⁻ → H₂) × 3. 6e⁻ cancel → <b>2Al + 6H⁺ → 2Al³⁺ + 3H₂</b>."],
+    ["Identify the oxidized and reduced elements in Mg + 2H₂O → Mg(OH)₂ + H₂.", "Mg: 0 → +2, so it is <b>oxidized</b> (reducing agent). H: +1 → 0, so it is <b>reduced</b> (H₂O is the oxidizing agent)."],
+    ["Compare the three types of intermolecular forces.", "<b>London dispersion:</b> temporary induced dipoles, in all molecules and the only force in nonpolar ones (O₂, noble gases), the weakest. <b>Dipole–dipole:</b> between polar molecules with permanent dipoles (HCl). <b>Hydrogen bonds:</b> H bonded to O, N or F; the strongest IMF but weaker than covalent bonds."],
+    ["Explain the relationship between IMFs, volatility, vapor pressure and boiling point.", "Weaker IMFs mean molecules escape more easily: more volatile, higher vapor pressure, lower boiling point (e.g. acetone). Stronger IMFs give the opposite (e.g. glycerin)."],
+    ["Compare evaporation and vaporization.", "Evaporation: spontaneous, from the surface of a non-boiling liquid below its boiling point. Vaporization: non-spontaneous change of a liquid or solid to gas (e.g. boiling water to steam). Neither breaks covalent bonds."],
+    ["Describe the four types of crystalline solids with an example each.", "<b>Ionic</b> (NaCl): hard, brittle, conducts when liquid. <b>Metallic</b> (Cu): shiny, malleable, conducts well. <b>Covalent network</b> (diamond): very hard, very high melting point, non-conductive. <b>Molecular</b> (sucrose): low melting point, non-conductive."],
+    ["Compare solutions, colloids and suspensions.", "Solutions: homogeneous, 0.01–1 nm, don't separate or scatter light, can't be filtered. Colloids: 1–1000 nm, stay dispersed, scatter light (Tyndall effect). Suspensions: over 1000 nm, settle out, can be filtered."],
+    ["State Henry's law and explain the effect of temperature on gas solubility.", "At constant temperature, gas solubility is proportional to its partial pressure: C = kP. Increasing temperature decreases gas solubility (molecules gain kinetic energy and escape), but usually increases solid solubility."],
+    ["Explain hyperosmotic, hyposmotic and isotonic solutions and give the IV saline concentration.", "Hyperosmotic: higher osmotic pressure than body fluids, so cells lose water and shrivel. Hyposmotic: lower, so water enters and cells burst. Isotonic: equal, used for IV; isotonic saline = <b>0.9% (m/v) NaCl</b> (0.9 g per 100 mL)."],
+    ["Compare strong and weak electrolytes, and the Arrhenius and Brønsted–Lowry definitions.", "Strong electrolytes dissociate completely (HCl, NaOH, NaCl); weak ones partially (CH₃COOH, NH₃). Arrhenius: acid gives H⁺, base gives OH⁻ in water. Brønsted–Lowry: acid = proton donor, base = proton acceptor."],
+    ["Calculate the pH and pOH of a solution with [H⁺] = 1 × 10⁻⁵ M and say whether it is acidic or basic.", "pH = −log(1 × 10⁻⁵) = <b>5</b>; pOH = 14 − 5 = <b>9</b>. pH below 7, so it is <b>acidic</b>."]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

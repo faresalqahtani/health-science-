@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 7 – Electron Transfer (Redox) Reactions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="main"></main>
+<script>
+window.PAGE = {
+  id: "u7",
+  title: "Unit 7 · Electron Transfer Reactions (Redox)",
+  intro: `<p>Oxidation and reduction, oxidizing and reducing agents, oxidation-number rules, balancing redox reactions with half-reactions, Lewis dot notation and radicals.</p>`,
+  prev: ["unit6.html", "Previous Chapter"],
+  next: ["unit8.html", "Next Chapter"],
+  topics: [
+    {
+      title: "Oxidation and reduction",
+      html: `
+<ul>
+<li>A <b>redox reaction</b> combines oxidation and reduction; electrons are <b>transferred</b> from one substance to another.</li>
+<li><b>Oxidation = loss</b> of electrons: Na → Na<sup>+</sup> + e<sup>−</sup></li>
+<li><b>Reduction = gain</b> of electrons: Cl<sub>2</sub> + 2e<sup>−</sup> → 2Cl<sup>−</sup></li>
+<li>Net: 2Na + Cl<sub>2</sub> → 2Na<sup>+</sup> + 2Cl<sup>−</sup></li>
+<li>Oxidation and reduction <b>always happen together</b>. Electrons lost by one substance = electrons gained by the other.</li>
+</ul>
+<div class="box"><b>Memory trick: OIL RIG</b><b>O</b>xidation <b>I</b>s <b>L</b>oss, <b>R</b>eduction <b>I</b>s <b>G</b>ain (of electrons).</div>`,
+      quiz: [
+        ["Oxidation is the:", "Loss of electrons", "Gain of electrons", "Gain of protons", "Loss of neutrons"],
+        ["Reduction is the:", "Gain of electrons", "Loss of electrons", "Loss of protons", "Gain of neutrons"],
+        ["Na → Na⁺ + e⁻ is a(n):", "Oxidation half-reaction", "Reduction half-reaction", "Neutralization", "Dilution"],
+        ["Can oxidation happen without reduction?", "No, they always occur together", "Yes, always", "Only in water", "Only in solids"],
+        ["Cl₂ + 2e⁻ → 2Cl⁻ is a(n):", "Reduction half-reaction", "Oxidation half-reaction", "Combustion", "Precipitation"]
+      ]
+    },
+    {
+      title: "Oxidizing and reducing agents; oxidation number changes",
+      html: `
+<table>
+<tr><th></th><th>Oxidizing agent</th><th>Reducing agent</th></tr>
+<tr><td>What it does</td><td><b>Accepts</b> electrons</td><td><b>Donates</b> electrons</td></tr>
+<tr><td>What happens to it</td><td>It is <b>reduced</b></td><td>It is <b>oxidized</b></td></tr>
+<tr><td>Example</td><td>Cl<sub>2</sub> + 2e<sup>−</sup> → 2Cl<sup>−</sup></td><td>Na → Na<sup>+</sup> + e<sup>−</sup></td></tr>
+</table>
+<h3>In terms of oxidation number</h3>
+<ul>
+<li><b>Oxidation</b> = <b>increase</b> in oxidation number (e<sup>−</sup> loss).</li>
+<li><b>Reduction</b> = <b>decrease</b> in oxidation number (e<sup>−</sup> gain).</li>
+</ul>
+<div class="box"><b>The agent is the opposite</b>The oxidizing agent gets reduced; the reducing agent gets oxidized.</div>`,
+      quiz: [
+        ["The oxidizing agent:", "Accepts electrons and is reduced", "Donates electrons and is oxidized", "Is never changed", "Loses protons"],
+        ["The reducing agent:", "Donates electrons and is oxidized", "Accepts electrons", "Is reduced", "Gains oxidation number decrease"],
+        ["An increase in oxidation number means:", "Oxidation", "Reduction", "No reaction", "Neutralization"],
+        ["In 2Na + Cl₂ → 2NaCl, the reducing agent is:", "Na", "Cl₂", "NaCl", "Cl⁻"],
+        ["In Zn + Pt²⁺ → Pt + Zn²⁺, the oxidizing agent is:", "Pt²⁺", "Zn", "Pt", "Zn²⁺"]
+      ]
+    },
+    {
+      title: "Rules for assigning oxidation numbers",
+      html: `
+<ol>
+<li>Atoms of <b>free elements</b> = <b>0</b> (Na, O<sub>2</sub>, Zn).</li>
+<li>Sum in a <b>neutral molecule = 0</b> (and in an ion = its charge).</li>
+<li>Group <b>1A = +1</b>, <b>2A = +2</b>, <b>Al = +3</b>.</li>
+<li><b>H = +1</b>, <b>F = −1</b> in compounds.</li>
+<li><b>O = −2</b>.</li>
+<li>Group <b>7A = −1</b>, <b>6A = −2</b>, <b>5A = −3</b>.</li>
+</ol>
+<h3>Worked examples</h3>
+<p><b>Li<sub>2</sub>O</b>: 2(+1) + (−2) = 0 ✓</p>
+<p><b>CO<sub>2</sub></b>: x + 2(−2) = 0 → <b>C = +4</b></p>
+<p><b>H<sub>2</sub>SO<sub>4</sub></b>: 2(+1) + x + 4(−2) = 0 → <b>S = +6</b></p>`,
+      quiz: [
+        ["The oxidation number of an atom in a free element (e.g. O₂) is:", "0", "+1", "−2", "+2"],
+        ["In CO₂, the oxidation number of carbon is:", "+4", "−4", "+2", "0"],
+        ["In compounds, oxygen usually has an oxidation number of:", "−2", "+2", "−1", "0"],
+        ["Group 2A metals in compounds have oxidation number:", "+2", "+1", "+3", "−2"],
+        ["In H₂SO₄, the oxidation number of S is:", "+6", "+4", "−2", "+2"]
+      ]
+    },
+    {
+      title: "Balancing redox reactions (half-reaction method)",
+      html: `
+<h3>Example 1: Cu²⁺ + Zn → Cu + Zn²⁺</h3>
+<ul>
+<li>Oxidation: Zn → Zn<sup>2+</sup> + 2e<sup>−</sup> → Zn is the <b>reducing agent</b>.</li>
+<li>Reduction: Cu<sup>2+</sup> + 2e<sup>−</sup> → Cu → Cu<sup>2+</sup> is the <b>oxidizing agent</b>.</li>
+</ul>
+<p><b>Rules:</b> balance each half for <b>atoms</b> and <b>charge</b>, then add them so the electrons <b>cancel</b>. <b>Never</b> leave e<sup>−</sup> in the net equation.</p>
+<h3>Example 2: Al + H⁺ → Al³⁺ + H₂</h3>
+<ul>
+<li>Oxidation: (Al → Al<sup>3+</sup> + 3e<sup>−</sup>) × <b>2</b> = 6e<sup>−</sup></li>
+<li>Reduction: (2H<sup>+</sup> + 2e<sup>−</sup> → H<sub>2</sub>) × <b>3</b> = 6e<sup>−</sup></li>
+<li>Net: <b>2Al + 6H<sup>+</sup> → 2Al<sup>3+</sup> + 3H<sub>2</sub></b></li>
+</ul>
+<h3>Slide exercises, solved</h3>
+<ul>
+<li><b>CuO + H<sub>2</sub> → Cu + H<sub>2</sub>O</b>: Cu goes +2 → 0 (reduced), so <b>CuO is the oxidizing agent</b>; H goes 0 → +1 (oxidized), so <b>H<sub>2</sub> is the reducing agent</b>.</li>
+<li><b>Mg + 2H<sub>2</sub>O → Mg(OH)<sub>2</sub> + H<sub>2</sub></b>: <b>Mg is oxidized</b> (0 → +2); <b>H is reduced</b> (+1 → 0).</li>
+</ul>`,
+      quiz: [
+        ["When balancing redox reactions, electrons must:", "Cancel out so none appear in the net equation", "Appear on both sides of the final equation", "Be ignored", "Be doubled"],
+        ["In 2Al + 6H⁺ → 2Al³⁺ + 3H₂, how many electrons are transferred in total?", "6", "3", "2", "12"],
+        ["In CuO + H₂ → Cu + H₂O, the oxidizing agent is:", "CuO", "H₂", "Cu", "H₂O"],
+        ["In Mg + 2H₂O → Mg(OH)₂ + H₂, the element oxidized is:", "Mg", "H", "O", "None"],
+        ["In Cu²⁺ + Zn → Cu + Zn²⁺, Zn is:", "Oxidized (the reducing agent)", "Reduced (the oxidizing agent)", "Unchanged", "A spectator ion"]
+      ]
+    },
+    {
+      title: "Lewis dot notation and radicals",
+      html: `
+<ul>
+<li><b>Electron-dot (Lewis) notation</b> shows only the <b>valence electrons</b>, as dots around the element's symbol. Inner-shell electrons are <b>not</b> shown.</li>
+<li>Examples from the slides: <b>chlorine</b> (Z = 17, 7 valence electrons, 7 dots) · <b>neon</b> (Z = 10, 8 valence electrons, 8 dots).</li>
+<li>A <b>radical</b> is an atom, molecule or ion with an <b>unpaired valence electron</b>.</li>
+</ul>
+<div class="box"><b>Health link</b>Free radicals are very reactive because of that unpaired electron; antioxidants neutralize them.</div>`,
+      quiz: [
+        ["Lewis dot notation shows:", "Only the valence electrons", "All electrons", "Only the protons", "Only inner-shell electrons"],
+        ["How many dots are in the Lewis symbol for chlorine?", "7", "17", "8", "1"],
+        ["How many dots are in the Lewis symbol for neon?", "8", "10", "2", "0"],
+        ["A radical has:", "An unpaired valence electron", "No electrons", "Only paired electrons", "Extra protons"],
+        ["In Lewis notation, inner-shell electrons are:", "Not shown", "Shown as crosses", "Shown as lines", "Shown in brackets"]
+      ]
+    }
+  ],
+  review: [
+    ["A redox reaction involves the transfer of:", "Electrons", "Protons only", "Neutrons", "Whole molecules"],
+    ["Total electrons lost by one substance:", "Equal the total electrons gained by the other", "Are always more than gained", "Are always zero", "Are always less than gained"],
+    ["Which is the reduction half of 2Na + Cl₂ → 2NaCl?", "Cl₂ + 2e⁻ → 2Cl⁻", "Na → Na⁺ + e⁻", "2Na → 2Na⁺", "NaCl → Na + Cl"],
+    ["A decrease in oxidation number means:", "Reduction", "Oxidation", "Combustion", "Ionization"],
+    ["The substance that is reduced is called the:", "Oxidizing agent", "Reducing agent", "Catalyst", "Spectator"],
+    ["The oxidation number of Li in Li₂O is:", "+1", "+2", "−1", "0"],
+    ["The oxidation number of Al in Al₂O₃ is:", "+3", "+2", "−3", "+6"],
+    ["H in compounds (with non-metals) has oxidation number:", "+1", "−1", "0", "+2"],
+    ["F in compounds has oxidation number:", "−1", "+1", "−2", "0"],
+    ["Group 5A elements (e.g. N in nitrides) have oxidation number:", "−3", "−2", "−1", "+5"],
+    ["The sum of oxidation numbers in a neutral molecule is:", "0", "+1", "Equal to the number of atoms", "−2"],
+    ["In NH₃, the oxidation number of N is:", "−3", "+3", "0", "+1"],
+    ["In Zn → Zn²⁺ + 2e⁻, the oxidation number of zinc changes from:", "0 to +2", "+2 to 0", "0 to −2", "+1 to +2"],
+    ["In 2Al + 6H⁺ → 2Al³⁺ + 3H₂, the aluminium half-reaction is multiplied by:", "2", "3", "6", "1"],
+    ["In CuO + H₂ → Cu + H₂O, the reducing agent is:", "H₂", "CuO", "Cu", "H₂O"],
+    ["In Mg + 2H₂O → Mg(OH)₂ + H₂, which element is reduced?", "Hydrogen", "Magnesium", "Oxygen", "None"],
+    ["Which statement is true about a net ionic redox equation?", "It should never contain electrons", "It always contains electrons", "It has only reactants", "It has no charges"],
+    ["Each half-reaction must be balanced for:", "Atoms and charge", "Colour", "Mass only", "Temperature"],
+    ["A species with an unpaired valence electron is a:", "Radical", "Noble gas", "Salt", "Buffer"],
+    ["Electron-dot notation is also called:", "Lewis dot notation", "Henry notation", "Arrhenius notation", "Bronsted notation"]
+  ]
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>
